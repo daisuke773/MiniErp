@@ -1,0 +1,23 @@
+## .NET
+bin/
+obj/
+
+## Visual Studio
+.vs/
+*.user
+*.suo
+
+## Rider / VSCode
+.idea/
+.vscode/
+
+## EF Core
+**/Migrations/*.Designer.cs
+**/Migrations/*Snapshot.cs
+
+## Secrets
+**/appsettings.Development.json
+
+## OS
+Thumbs.db
+.DS_Store
